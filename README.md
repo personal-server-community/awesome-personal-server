@@ -46,6 +46,8 @@ List of resources useful to run a personal server.
 * [Tiddlywiki](https://tiddlywiki.com/) - Wiki 
 * [Wallabag](https://wallabag.org) - Read it later
 
+* [SiteWatcher](https://github.com/NikKurkov/sitewatcher) - Website uptime, certificate and domain expiry monitoring.
+
 ## Hardware
 
 ### Singleboard
